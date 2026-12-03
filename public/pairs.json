@@ -1,0 +1,432 @@
+{
+  "source": {
+    "title": "Federal Benefits for Veterans, Dependents, Survivors, and Caregivers, 2026 Edition",
+    "publisher": "U.S. Department of Veterans Affairs",
+    "note": "Information in the booklet is validated by VA as of October 10, 2026.",
+    "url": "https://www.va.gov/opa/publications/"
+  },
+  "categories": [
+    { "id": "health", "label": "Health Care", "color": "#3f57a6", "icon": "health" },
+    { "id": "disability", "label": "Disability & Pension", "color": "#a23737", "icon": "disability" },
+    { "id": "education", "label": "Education & Careers", "color": "#bd5727", "icon": "education" },
+    { "id": "housing", "label": "Home & Housing", "color": "#8e704f", "icon": "housing" },
+    { "id": "insurance", "label": "Life Insurance", "color": "#6f7a41", "icon": "insurance" },
+    { "id": "family", "label": "Family & Survivors", "color": "#07648d", "icon": "family" },
+    { "id": "memorial", "label": "Burial & Memorial", "color": "#2378c3", "icon": "memorial" }
+  ],
+  "pairs": [
+    {
+      "id": "veterans-crisis-line",
+      "category": "health",
+      "situation": "A Veteran you love is in crisis and needs support right now.",
+      "benefit": "Veterans Crisis Line",
+      "explanation": "Dial 988 then Press 1, send a text message to 838255, or chat online at VeteransCrisisLine.net/chat. You don't have to be enrolled in VA benefits or health care to connect.",
+      "url": "https://www.veteranscrisisline.net/",
+      "source": { "section": "Veterans Crisis Line", "page": 23, "pdfPage": 29 },
+      "lastChecked": "2026-12"
+    },
+    {
+      "id": "vet-centers",
+      "category": "health",
+      "situation": "You served in a combat zone and want confidential counseling nearby.",
+      "benefit": "Vet Centers",
+      "explanation": "Vet Centers provide confidential, community-based counseling, outreach, and referral services. Counseling for individuals, groups, couples, and families is offered at no cost and without time limitation.",
+      "url": "https://www.vetcenter.va.gov/",
+      "source": { "section": "Vet Centers", "page": 20, "pdfPage": 26 },
+      "lastChecked": "2026-12"
+    },
+    {
+      "id": "beneficiary-travel",
+      "category": "health",
+      "situation": "You're rated 30% and spend a lot on gas getting to VA appointments.",
+      "benefit": "Beneficiary Travel",
+      "explanation": "Eligible Veterans, including those with a service-connected disability rating of 30% or more, may get mileage reimbursement for travel related to VA medical care. Mileage reimbursement is currently 41.5 cents per mile, with a deductible of $3 one-way or $6 round-trip.",
+      "url": "https://www.va.gov/health-care/file-travel-pay-reimbursement/",
+      "source": { "section": "Reimbursement of Travel Costs", "page": 18, "pdfPage": 24 },
+      "lastChecked": "2026-12"
+    },
+    {
+      "id": "community-care",
+      "category": "health",
+      "situation": "The VA clinic that offers your primary care is over a 30-minute drive.",
+      "benefit": "Community Care",
+      "explanation": "You may be eligible to receive VA care from a community provider if your average drive to a VA medical facility that provides the service you need takes more than 30 minutes for primary care or 60 minutes for specialty care. In most cases, you must get approval from VA first.",
+      "url": "https://department.va.gov/vha/community-care/",
+      "source": { "section": "Veterans Community Care Program: Access Standards", "page": 10, "pdfPage": 16 },
+      "lastChecked": "2026-12"
+    },
+    {
+      "id": "caregiver-support",
+      "category": "health",
+      "situation": "You care for a Veteran full time and want training and support.",
+      "benefit": "Caregiver Support Program",
+      "explanation": "Benefits include access to individual and group support, skills training, peer support mentoring, respite care, and more. Caregiver Support Program teams are available at every VA medical center.",
+      "url": "https://www.caregiver.va.gov/",
+      "source": { "section": "Caregiver Support Program (CSP)", "page": 26, "pdfPage": 32 },
+      "lastChecked": "2026-12"
+    },
+    {
+      "id": "foreign-medical-program",
+      "category": "health",
+      "situation": "You live overseas and need care for your service-connected condition.",
+      "benefit": "Foreign Medical Program",
+      "explanation": "The Foreign Medical Program pays or reimburses health care claims for treatment of a Veteran's VA-rated service-connected disability while the Veteran is living or traveling abroad. All Veterans living or planning to travel outside the U.S. should register with FMP.",
+      "url": "https://www.va.gov/health-care/foreign-medical-program/",
+      "source": { "section": "Foreign Medical Program", "page": 25, "pdfPage": 31 },
+      "lastChecked": "2026-12"
+    },
+    {
+      "id": "disability-compensation",
+      "category": "disability",
+      "situation": "An injury from your time in service still affects your daily life.",
+      "benefit": "Disability Compensation",
+      "explanation": "Disability compensation is a tax-free monetary benefit paid to Veterans with disabilities that are the result of a disease or injury incurred or aggravated during active military service. The amount is graduated from 10% to 100%, in increments of 10%.",
+      "url": "https://www.va.gov/disability/eligibility/",
+      "source": { "section": "Disability Compensation", "page": 29, "pdfPage": 35 },
+      "lastChecked": "2026-12"
+    },
+    {
+      "id": "clothing-allowance",
+      "category": "disability",
+      "situation": "The prosthetic for your service injury keeps wearing out your clothes.",
+      "benefit": "Clothing Allowance",
+      "explanation": "A Veteran with service-connected disabilities that require prosthetic or orthopedic appliances may receive an annual clothing allowance. The prescribed device must cause wear and tear to the clothing.",
+      "url": "https://www.va.gov/disability/compensation-rates/special-benefit-allowance-rates/",
+      "source": { "section": "Clothing Allowance", "page": 31, "pdfPage": 37 },
+      "lastChecked": "2026-12"
+    },
+    {
+      "id": "specially-adapted-housing",
+      "category": "disability",
+      "situation": "You lost the use of both legs in service and need an adapted home.",
+      "benefit": "Specially Adapted Housing Grant",
+      "explanation": "VA may approve a grant to help with the cost of building, buying, or adapting a home for Veterans and Service members with certain service-connected disabilities, such as the loss, or loss of use, of more than one limb. Eligible Veterans may receive up to six uses of the grant.",
+      "url": "https://www.va.gov/housing-assistance/disability-housing-grants/",
+      "source": { "section": "Specially Adapted Housing (SAH) Grant", "page": 32, "pdfPage": 38 },
+      "lastChecked": "2026-12"
+    },
+    {
+      "id": "veterans-pension",
+      "category": "disability",
+      "group": "pension",
+      "situation": "You're a low-income wartime Veteran, age 65 or older.",
+      "benefit": "Veterans Pension",
+      "explanation": "Low-income wartime Veterans may qualify for pension if they meet certain service, income, and net worth limits set by law and are age 65 or older, or meet other criteria. Payments bring the Veteran's total income to a level set by Congress.",
+      "url": "https://www.va.gov/pension/",
+      "source": { "section": "Eligibility for Veterans Pension", "page": 39, "pdfPage": 45 },
+      "lastChecked": "2026-12"
+    },
+    {
+      "id": "aid-and-attendance",
+      "category": "disability",
+      "group": "pension",
+      "situation": "You get VA pension and now need someone's help to dress and eat.",
+      "benefit": "Aid and Attendance",
+      "explanation": "Veterans who are eligible for VA pension and require the aid and attendance of another person, or are housebound, may be eligible for a higher maximum annual pension rate. These benefits are paid in addition to monthly pension.",
+      "url": "https://www.va.gov/pension/aid-attendance-housebound/",
+      "source": { "section": "Aid and Attendance and Housebound Benefits", "page": 40, "pdfPage": 46 },
+      "lastChecked": "2026-12"
+    },
+    {
+      "id": "post-9-11-gi-bill",
+      "category": "education",
+      "group": "gi-bill",
+      "situation": "You served 90+ days on active duty after 9/11 and want a degree.",
+      "benefit": "Post-9/11 GI Bill",
+      "explanation": "Eligible Service members and Veterans may receive up to 36 months of entitlement. Tuition and fees are paid to the school, and a monthly housing allowance is paid to the student, provided the student attends more than half-time.",
+      "url": "https://www.va.gov/education/about-gi-bill-benefits/post-9-11/",
+      "source": { "section": "Post-9/11 GI Bill", "page": 42, "pdfPage": 48 },
+      "lastChecked": "2026-12"
+    },
+    {
+      "id": "yellow-ribbon",
+      "category": "education",
+      "group": "gi-bill",
+      "situation": "Your private college charges more than the GI Bill will pay.",
+      "benefit": "Yellow Ribbon Program",
+      "explanation": "Schools can voluntarily agree with VA to fund tuition and fees that exceed the amounts payable under the Post-9/11 GI Bill. The school contributes a specified amount, and VA matches it, not to exceed 50% of the difference.",
+      "url": "https://www.va.gov/education/about-gi-bill-benefits/post-9-11/yellow-ribbon-program/",
+      "source": { "section": "The Yellow Ribbon G.I. Bill Education Enhancement Program", "page": 43, "pdfPage": 49 },
+      "lastChecked": "2026-12"
+    },
+    {
+      "id": "stem-scholarship",
+      "category": "education",
+      "group": "gi-bill",
+      "situation": "You're an engineering major about to run out of GI Bill benefits.",
+      "benefit": "STEM Scholarship",
+      "explanation": "The Edith Nourse Rogers STEM Scholarship provides up to nine months of additional benefits (to a maximum of $30,000) to qualifying Veterans and Fry Scholars who have used, or will use within 180 days, all their Post-9/11 GI Bill entitlement.",
+      "url": "https://www.va.gov/education/other-va-education-benefits/stem-scholarship/",
+      "source": { "section": "Edith Nourse Rogers STEM Scholarship", "page": 44, "pdfPage": 50 },
+      "lastChecked": "2026-12"
+    },
+    {
+      "id": "dependents-educational-assistance",
+      "category": "education",
+      "situation": "Your parent is totally disabled from service, and you want college.",
+      "benefit": "Dependents' Educational Assistance",
+      "explanation": "The Survivors' and Dependents' Educational Assistance (DEA) program offers education and training opportunities to eligible dependents of Veterans who are permanently and totally disabled due to a service-related condition, or who died while on active duty or as a result of a service-related condition.",
+      "url": "https://www.va.gov/family-and-caregiver-benefits/education-and-careers/dependents-education-assistance/",
+      "source": { "section": "Survivor's and Dependents' Educational Assistance (DEA)", "page": 45, "pdfPage": 51 },
+      "lastChecked": "2026-12"
+    },
+    {
+      "id": "veteran-readiness-employment",
+      "category": "education",
+      "situation": "Your service-connected disability makes it hard to keep a job.",
+      "benefit": "Veteran Readiness & Employment",
+      "explanation": "VR&E, also called the Chapter 31 program, provides services to eligible Service members and Veterans with service-connected disabilities and an employment handicap to help them prepare for, obtain, and maintain suitable employment.",
+      "url": "https://www.va.gov/careers-employment/vocational-rehabilitation/",
+      "source": { "section": "Veteran Readiness and Employment (VR&E)", "page": 35, "pdfPage": 41 },
+      "lastChecked": "2026-12"
+    },
+    {
+      "id": "career-counseling",
+      "category": "education",
+      "situation": "You're leaving the military and want help choosing a career path.",
+      "benefit": "Chapter 36 Career Guidance",
+      "explanation": "VA's Education and Career Counseling Program (Chapter 36) offers transitioning Veterans, Service members, and dependents personalized counseling and support to guide their career paths and help them achieve their goals.",
+      "url": "https://www.va.gov/careers-employment/education-and-career-counseling/",
+      "source": { "section": "Chapter 36 Personalized Career Planning and Guidance", "page": 38, "pdfPage": 44 },
+      "lastChecked": "2026-12"
+    },
+    {
+      "id": "userra",
+      "category": "education",
+      "situation": "You're back from active duty and want your old civilian job back.",
+      "benefit": "USERRA Reemployment Rights",
+      "explanation": "USERRA provides employment and reemployment rights for people who left civilian jobs to serve in the uniformed services. A covered person is placed in their previous position, or the one most like it, as if they had never left.",
+      "url": "https://www.dol.gov/agencies/vets/programs/userra",
+      "source": { "section": "Uniformed Services Re-Employment Rights", "page": 66, "pdfPage": 72 },
+      "lastChecked": "2026-12"
+    },
+    {
+      "id": "veterans-preference",
+      "category": "education",
+      "situation": "You're applying for federal jobs and want your service to count.",
+      "benefit": "Veterans' Preference",
+      "explanation": "By law, Veterans who are disabled or who served on active duty during certain specified time periods or in military campaigns are entitled to preference over others when hiring from competitive lists of eligible candidates.",
+      "url": "https://www.va.gov/careers-employment/",
+      "source": { "section": "Veterans Preference for Federal Jobs", "page": 102, "pdfPage": 108 },
+      "lastChecked": "2026-12"
+    },
+    {
+      "id": "home-loan-guaranty",
+      "category": "housing",
+      "group": "home-loan",
+      "situation": "You want to buy a condo or build a house after you leave service.",
+      "benefit": "VA Home Loan Guaranty",
+      "explanation": "A VA loan guaranty helps protect lenders from loss if the borrower fails to repay the loan. It can be used to buy or build a home, buy a condominium unit, improve a home, refinance, and more.",
+      "url": "https://www.benefits.va.gov/homeloans/",
+      "source": { "section": "Home Loan Guaranty Uses", "page": 49, "pdfPage": 55 },
+      "lastChecked": "2026-12"
+    },
+    {
+      "id": "funding-fee-exemption",
+      "category": "housing",
+      "group": "home-loan",
+      "situation": "You get VA disability compensation and you're closing on a VA loan.",
+      "benefit": "Funding Fee Exemption",
+      "explanation": "A funding fee must be paid to VA unless the Veteran is exempt. Veterans and Service members receiving VA service-connected disability compensation are exempt.",
+      "url": "https://www.va.gov/housing-assistance/home-loans/funding-fee-and-closing-costs/",
+      "source": { "section": "Home Loan Guaranty Funding Fees", "page": 52, "pdfPage": 58 },
+      "lastChecked": "2026-12"
+    },
+    {
+      "id": "native-american-direct-loan",
+      "category": "housing",
+      "situation": "You're a Native American Veteran who wants to build on Trust Land.",
+      "benefit": "Native American Direct Loan",
+      "explanation": "Eligible Native American Veterans can get a direct loan from VA to buy, build, or improve a home on federal Trust Land, or to refinance. There is no loan limit for Veterans using their entitlement for NADL to build or buy a home on federal Trust Land.",
+      "url": "https://www.va.gov/housing-assistance/home-loans/loan-types/native-american-direct-loan/",
+      "source": { "section": "Loans for Native American Veterans", "page": 57, "pdfPage": 63 },
+      "lastChecked": "2026-12"
+    },
+    {
+      "id": "default-assistance",
+      "category": "housing",
+      "group": "home-loan",
+      "situation": "You've missed payments on your VA-backed mortgage and feel worried.",
+      "benefit": "Mortgage Default Assistance",
+      "explanation": "When a VA-guaranteed home loan becomes delinquent, VA may provide supplemental servicing assistance. Call 877-827-3702 to reach VA loan technicians who can discuss potential ways to help save the loan.",
+      "url": "https://www.benefits.va.gov/homeloans/",
+      "source": { "section": "Assistance to Veterans with VA-Guaranteed Home Loans", "page": 55, "pdfPage": 61 },
+      "lastChecked": "2026-12"
+    },
+    {
+      "id": "homeless-call-center",
+      "category": "housing",
+      "situation": "You're at risk of losing your housing and need help right away.",
+      "benefit": "Homeless Veterans Call Center",
+      "explanation": "Call the National Call Center for Homeless Veterans at 877-4AIDVET (877-424-3838). The service is free, confidential, and staffed 24/7 with trained counselors who can connect Veterans with the nearest VA medical center for help.",
+      "url": "https://department.va.gov/homeless/",
+      "source": { "section": "Preventing Veteran Homelessness", "page": 56, "pdfPage": 62 },
+      "lastChecked": "2026-12"
+    },
+    {
+      "id": "sgli",
+      "category": "insurance",
+      "group": "sgli",
+      "situation": "You're on active duty and want to know your automatic life coverage.",
+      "benefit": "Servicemembers' Group Life Insurance",
+      "explanation": "Active-duty members are automatically insured by law for $500,000 under SGLI. Members can choose less coverage, in $50,000 increments, or decline coverage.",
+      "url": "https://www.va.gov/life-insurance/options-eligibility/sgli/",
+      "source": { "section": "Servicemembers' Group Life Insurance (SGLI)", "page": 59, "pdfPage": 65 },
+      "lastChecked": "2026-12"
+    },
+    {
+      "id": "tsgli",
+      "category": "insurance",
+      "group": "sgli",
+      "situation": "You're a Service member recovering from a traumatic injury.",
+      "benefit": "SGLI Traumatic Injury Protection",
+      "explanation": "TSGLI provides payment to traumatically injured Service members who have suffered certain losses due to traumatic injury. The benefit ranges between $25,000 and $100,000, depending on the loss suffered.",
+      "url": "https://www.va.gov/life-insurance/options-eligibility/tsgli/",
+      "source": { "section": "SGLI Traumatic Injury Protection (TSGLI)", "page": 60, "pdfPage": 66 },
+      "lastChecked": "2026-12"
+    },
+    {
+      "id": "vgli",
+      "category": "insurance",
+      "group": "sgli",
+      "situation": "You just left the military and want to keep your SGLI coverage.",
+      "benefit": "Veterans' Group Life Insurance",
+      "explanation": "VGLI is renewable group term life insurance for Service members who recently separated from service and had SGLI. If they apply within 240 days of separation, they don't need to submit evidence of good health.",
+      "url": "https://www.va.gov/life-insurance/options-eligibility/vgli/",
+      "source": { "section": "Veterans' Group Life Insurance (VGLI)", "page": 62, "pdfPage": 68 },
+      "lastChecked": "2026-12"
+    },
+    {
+      "id": "valife",
+      "category": "insurance",
+      "situation": "You have a VA disability rating and want whole life coverage, no exam.",
+      "benefit": "Veterans Affairs Life Insurance",
+      "explanation": "VALife is guaranteed acceptance whole life insurance available to all Veterans aged 80 and under who have a VA disability rating of 0 to 100%, with no medical underwriting. The maximum coverage is $40,000.",
+      "url": "https://www.va.gov/life-insurance/options-eligibility/valife/",
+      "source": { "section": "Veterans Affairs Life Insurance (VALife)", "page": 63, "pdfPage": 69 },
+      "lastChecked": "2026-12"
+    },
+    {
+      "id": "vmli",
+      "category": "insurance",
+      "situation": "You got an adapted housing grant and want to protect your mortgage.",
+      "benefit": "Veterans' Mortgage Life Insurance",
+      "explanation": "VMLI is mortgage protection insurance for Service members and Veterans under 70 who have severe service-connected disabilities and receive a Specially Adapted Housing grant. Maximum coverage is the lesser of the mortgage balance or $200,000.",
+      "url": "https://www.va.gov/life-insurance/options-eligibility/vmli/",
+      "source": { "section": "Veterans' Mortgage Life Insurance (VMLI)", "page": 64, "pdfPage": 70 },
+      "lastChecked": "2026-12"
+    },
+    {
+      "id": "dic",
+      "category": "family",
+      "group": "survivors",
+      "situation": "Your spouse, a Veteran, died from a service-connected condition.",
+      "benefit": "Dependency & Indemnity Compensation",
+      "explanation": "DIC is a tax-free monetary benefit generally payable to eligible survivors of Service members who died in the line of duty, or of Veterans whose death resulted from a service-related injury or disease.",
+      "url": "https://www.va.gov/family-and-caregiver-benefits/survivor-compensation/",
+      "source": { "section": "Dependency and Indemnity Compensation (DIC)", "page": 72, "pdfPage": 78 },
+      "lastChecked": "2026-12"
+    },
+    {
+      "id": "survivors-pension",
+      "category": "family",
+      "group": "survivors",
+      "situation": "Your late spouse was a wartime Veteran, and your income is low.",
+      "benefit": "Survivors Pension",
+      "explanation": "Survivors Pension is an income and net worth-based program payable to low-income surviving spouses or children who have not married or remarried since the death of the Veteran.",
+      "url": "https://www.va.gov/family-and-caregiver-benefits/survivor-compensation/survivors-pension/",
+      "source": { "section": "Survivors Pension", "page": 74, "pdfPage": 80 },
+      "lastChecked": "2026-12"
+    },
+    {
+      "id": "champva",
+      "category": "family",
+      "situation": "VA rates your spouse permanently and totally disabled. You need care.",
+      "benefit": "CHAMPVA",
+      "explanation": "Under CHAMPVA, certain dependents and survivors can get reimbursement for most medical expenses, such as inpatient, outpatient, mental health, prescription medication, skilled nursing care, and durable medical equipment.",
+      "url": "https://www.va.gov/family-and-caregiver-benefits/health-and-disability/champva/",
+      "source": { "section": "Civilian Health and Medical Program of the Department of Veterans Affairs (CHAMPVA)", "page": 27, "pdfPage": 33 },
+      "lastChecked": "2026-12"
+    },
+    {
+      "id": "camp-lejeune-family",
+      "category": "family",
+      "situation": "Your Veteran parent was stationed at Camp Lejeune in 1975. You're ill.",
+      "benefit": "Camp Lejeune Family Program",
+      "explanation": "The Camp Lejeune Family Member Program reimburses health care costs for family members of Veterans who were stationed at Camp Lejeune between August 1, 1953, and December 31, 1987. Costs must relate to one or more of 15 specified illnesses or medical conditions.",
+      "url": "https://www.clfamilymembers.fsc.va.gov/",
+      "source": { "section": "Camp Lejeune Family Member Program (CLFMP)", "page": 28, "pdfPage": 34 },
+      "lastChecked": "2026-12"
+    },
+    {
+      "id": "spina-bifida",
+      "category": "family",
+      "situation": "You were born with spina bifida, and your parent served in Vietnam.",
+      "benefit": "Spina Bifida Health Care",
+      "explanation": "For certain Korea, Vietnam, and Thailand Veterans' birth children diagnosed with spina bifida (except spina bifida occulta), VA provides comprehensive health care benefits, including outpatient, inpatient, pharmacy, prosthetics, medical equipment, and supplies.",
+      "url": "https://www.va.gov/family-and-caregiver-benefits/health-and-disability/spina-bifida-agent-orange/",
+      "source": { "section": "Spina Bifida Health Care Benefits Program (SBHCBP)", "page": 22, "pdfPage": 28 },
+      "lastChecked": "2026-12"
+    },
+    {
+      "id": "pre-need-eligibility",
+      "category": "memorial",
+      "situation": "You want to know now if you can be buried in a national cemetery.",
+      "benefit": "Pre-Need Burial Eligibility",
+      "explanation": "Veterans and eligible family members can apply in advance to confirm eligibility for burial in a VA national cemetery. You can apply online or with VA Form 40-10007.",
+      "url": "https://www.va.gov/burials-memorials/pre-need-eligibility/",
+      "source": { "section": "Pre-Need Burial Eligibility Determination", "page": 86, "pdfPage": 92 },
+      "lastChecked": "2026-12"
+    },
+    {
+      "id": "headstone-marker",
+      "category": "memorial",
+      "situation": "Your Veteran grandfather's grave in a private cemetery is unmarked.",
+      "benefit": "Government Headstone or Marker",
+      "explanation": "VA can provide, upon request, an inscribed headstone or marker for the unmarked grave of an eligible decedent at any national, state Veterans, tribal, or private cemetery. VA will deliver it at no cost, anywhere in the world.",
+      "url": "https://www.va.gov/burials-memorials/memorial-items/headstones-markers-medallions/",
+      "source": { "section": "Burial Headstones and Markers", "page": 87, "pdfPage": 93 },
+      "lastChecked": "2026-12"
+    },
+    {
+      "id": "presidential-memorial-certificate",
+      "category": "memorial",
+      "situation": "You want a certificate honoring your late father's military service.",
+      "benefit": "Presidential Memorial Certificate",
+      "explanation": "Presidential Memorial Certificates honor the memory of deceased persons whom VA finds eligible for burial in a national cemetery. Next of kin, a relative, friend, or authorized service representative may request one.",
+      "url": "https://www.va.gov/burials-memorials/memorial-items/presidential-memorial-certificates/",
+      "source": { "section": "Presidential Memorial Certificates (PMC)", "page": 92, "pdfPage": 98 },
+      "lastChecked": "2026-12"
+    },
+    {
+      "id": "burial-flag",
+      "category": "memorial",
+      "situation": "You want a U.S. flag to honor your Veteran mother at her funeral.",
+      "benefit": "Burial Flag",
+      "explanation": "VA will furnish a U.S. burial flag to recognize deceased Veterans who received an other than dishonorable discharge. In most cases, a funeral director will help the family get the flag.",
+      "url": "https://www.cem.va.gov/burial-memorial-benefits/#Burial-Flags",
+      "source": { "section": "Burial Flags", "page": 92, "pdfPage": 98 },
+      "lastChecked": "2026-12"
+    },
+    {
+      "id": "veterans-legacy-memorial",
+      "category": "memorial",
+      "situation": "You want to post photos and stories of your late Veteran uncle online.",
+      "benefit": "Veterans Legacy Memorial",
+      "explanation": "VLM is the Nation's first digital platform dedicated to the memory of nearly 10 million Veterans interred in VA national cemeteries and other cemeteries. Family, friends, and others can post tributes, images, and documents to a Veteran's page.",
+      "url": "https://www.vlm.cem.va.gov/",
+      "source": { "section": "Veterans Legacy Memorial (VLM)", "page": 94, "pdfPage": 100 },
+      "lastChecked": "2026-12"
+    },
+    {
+      "id": "commemorative-urn-plaque",
+      "category": "memorial",
+      "situation": "You plan to keep your Veteran's cremated remains instead of burial.",
+      "benefit": "Commemorative Urn or Plaque",
+      "explanation": "For families who choose not to inter a Veteran's remains, the National Cemetery Administration may provide a commemorative urn or plaque. If the family chooses one, VA can't inter the Veteran's remains in a national cemetery or provide a headstone, marker, or medallion.",
+      "url": "https://www.va.gov/burials-memorials/memorial-items/urns-and-plaques/",
+      "source": { "section": "Commemorative Plaque or Urn", "page": 90, "pdfPage": 96 },
+      "lastChecked": "2026-12"
+    }
+  ]
+}

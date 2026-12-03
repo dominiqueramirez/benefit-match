@@ -1,0 +1,6 @@
+node_modules
+dist
+*.local
+.DS_Store
+# Source booklet is public at https://www.va.gov/opa/publications/; not stored in the repo
+*.pdf
