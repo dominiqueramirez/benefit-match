@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://dominiqueramirez.github.io/benefit-match/sitemap.xml

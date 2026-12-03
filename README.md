@@ -38,3 +38,7 @@ Built with React, TypeScript, Tailwind CSS, and Vite. Colors, type (Public Sans)
 ## Deploy
 
 Pushing to `main` runs `.github/workflows/deploy.yml`, which tests, builds, and publishes to GitHub Pages. The Vite `base` in `vite.config.ts` must match the repository name (`/benefit-match/`).
+
+## Social preview and SEO
+
+Metadata (Open Graph, Twitter card, canonical URL, JSON-LD) is in `index.html`; `public/` holds `og-image.png` (1200×630), `apple-touch-icon.png`, `robots.txt`, and `sitemap.xml`. Both images are rendered from [`scripts/og-image.html`](scripts/og-image.html): open it in a browser and screenshot `#og` and `#touch` at 1x.

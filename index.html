@@ -3,15 +3,75 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Benefit Match: A Memory Game About VA Benefits</title>
     <meta
       name="description"
-      content="Benefit Match: a memory game that pairs real-life situations with the VA benefits that can help. Not an official VA website."
+      content="A free memory game that pairs real-life situations with the VA benefits that can help, using facts from VA's 2026 Federal Benefits booklet. Not an official VA website."
     />
+    <meta name="robots" content="index, follow" />
+    <meta name="theme-color" content="#162e51" />
+    <link rel="canonical" href="https://dominiqueramirez.github.io/benefit-match/" />
     <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
-    <title>Benefit Match</title>
+    <link rel="apple-touch-icon" href="./apple-touch-icon.png" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Benefit Match" />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:url" content="https://dominiqueramirez.github.io/benefit-match/" />
+    <meta property="og:title" content="Benefit Match: A Memory Game About VA Benefits" />
+    <meta
+      property="og:description"
+      content="Flip cards to match real-life situations with the VA benefits that can help. Learn a fact from VA's 2026 Federal Benefits booklet with every match."
+    />
+    <meta property="og:image" content="https://dominiqueramirez.github.io/benefit-match/og-image.png" />
+    <meta property="og:image:type" content="image/png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta
+      property="og:image:alt"
+      content="Benefit Match game cards: a Situation card reading 'Your private college charges more than the GI Bill will pay' matched with a Yellow Ribbon Program Benefit card."
+    />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Benefit Match: A Memory Game About VA Benefits" />
+    <meta
+      name="twitter:description"
+      content="Flip cards to match real-life situations with the VA benefits that can help. Not an official VA website."
+    />
+    <meta name="twitter:image" content="https://dominiqueramirez.github.io/benefit-match/og-image.png" />
+    <meta
+      name="twitter:image:alt"
+      content="Benefit Match game cards: a Situation card matched with a Yellow Ribbon Program Benefit card."
+    />
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "name": "Benefit Match",
+        "url": "https://dominiqueramirez.github.io/benefit-match/",
+        "description": "A memory game that pairs real-life situations with the VA benefits that can help, using facts from VA's 2026 Federal Benefits for Veterans, Dependents, Survivors, and Caregivers booklet.",
+        "applicationCategory": "GameApplication",
+        "genre": "Educational memory game",
+        "operatingSystem": "Any",
+        "browserRequirements": "Requires JavaScript",
+        "inLanguage": "en",
+        "isAccessibleForFree": true,
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+        "image": "https://dominiqueramirez.github.io/benefit-match/og-image.png",
+        "author": { "@type": "Person", "name": "Dominique Ramirez" }
+      }
+    </script>
   </head>
   <body>
     <div id="root"></div>
+    <noscript>
+      <h1>Benefit Match</h1>
+      <p>
+        A memory game that pairs real-life situations with the VA benefits that can help. Please turn
+        on JavaScript to play. Not an official VA website.
+      </p>
+    </noscript>
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>
